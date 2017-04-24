@@ -18,21 +18,21 @@ The database contains five tables(+ two for maintaining the relationship many to
 The tables constitute the base on which the view-modes are built on. The user has the possibility of playing with the information he wants. 
 
 #### `Constraints:`
-
-1. _*ONE-to-ONE*_
- * one POPULATION belongs to one LOCATION
- * one LOCATION belongs to one POPULATION
-
-2. _MANY-to-ONE_
-* one/many EARTHQUAKE affect one  LOCATION  
-
-3. _MANY-to-MANY (LOCATION - ONG_)
- * one/many LOCATION benefit from one/many ONG
- * one/many ONG apply to one/many LOCATION
-
-4. _MANY-to-MANY_
- * one/many LOCATION benefit from one/many 
- * one/many ONG apply to one/many SUPPLIES
+>
+>1. _*ONE-to-ONE*_
+> * one POPULATION belongs to one LOCATION
+> * one LOCATION belongs to one POPULATION
+>
+>2. _MANY-to-ONE_
+>* one/many EARTHQUAKE affect one  LOCATION  
+>
+>3. _MANY-to-MANY (LOCATION - ONG_)
+> * one/many LOCATION benefit from one/many ONG
+> * one/many ONG apply to one/many LOCATION
+>
+>4. _MANY-to-MANY_
+> * one/many LOCATION benefit from one/many 
+> * one/many ONG apply to one/many SUPPLIES
 ***
 >  Database Diagram
 ***
