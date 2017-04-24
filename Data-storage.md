@@ -37,4 +37,4 @@ The tables constitute the base on which the view-modes are built on. The user ha
 >  Database Diagram
 ***
 
-
+![alt text](https://github.com/AlenaHa/tw-NEDa/blob/master/tw-NEDa-backend/src/main/resources/tables-diagram-NEDa.png "Use-Case diagram")
