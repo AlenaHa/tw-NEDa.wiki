@@ -9,14 +9,14 @@ The third part, `the controller`, accepts input and converts it to commands for 
 
  `The application uses a Model-View-Controller architecture. `
 ***
-Advantages
-1. Simultaneous development 
+## `Advantages`
+1. `Simultaneous development`
 * Multiple developers can work simultaneously on the model, controller and views.
-2. High cohesion 
+2. `High cohesion`
 * MVC enables logical grouping of related actions on a controller together. The views for a specific model are also grouped together.
-3. Low coupling 
+3. `Low coupling `
 * The very nature of the MVC framework is such that there is low coupling among models, views or controllers
-4. Ease of modification 
+4. `Ease of modification`
 * Because of the separation of responsibilities, future development or modification is easier
 Multiple views for a model - Models can have multiple views
 
